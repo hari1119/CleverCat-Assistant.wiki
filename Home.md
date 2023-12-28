@@ -2,7 +2,7 @@ creating a software product involves various phases, and choosing the right tool
 
 ### 1. Planning and Requirement Analysis
 - **Tools**: 
-  - **PlantUML** : 
+  - **Violet UML Editor** : 
   - **Jira**: For project management, tracking tasks, and managing the development process.
   - **Trello**: Collaborative tool for organizing tasks and planning workflows.
   - **Lucidchart or Draw.io**: For creating diagrams and visual representations of project workflows and system architectures.
