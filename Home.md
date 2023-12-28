@@ -2,8 +2,8 @@ creating a software product involves various phases, and choosing the right tool
 
 ### 1. Planning and Requirement Analysis
 - **Tools**: 
-  - **Violet UML Editor** :
-  - **Visio** : 
+  - **Violet UML Editor** : Open source
+  - **Visio** : commercial software
   - **gliffy** : Paid version. 
   - **Jira**: For project management, tracking tasks, and managing the development process.
   - **Trello**: Collaborative tool for organizing tasks and planning workflows.
