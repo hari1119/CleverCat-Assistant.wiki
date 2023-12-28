@@ -4,6 +4,7 @@ creating a software product involves various phases, and choosing the right tool
 - **Tools**: 
   - **Violet UML Editor** :
   - **Visio** : 
+  - **gliffy** : Paid version. 
   - **Jira**: For project management, tracking tasks, and managing the development process.
   - **Trello**: Collaborative tool for organizing tasks and planning workflows.
   - **Lucidchart or Draw.io**: For creating diagrams and visual representations of project workflows and system architectures.
