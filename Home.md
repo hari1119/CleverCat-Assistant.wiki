@@ -8,6 +8,7 @@ creating a software product involves various phases, and choosing the right tool
   - **Jira**: For project management, tracking tasks, and managing the development process.                           
               > https://clevercat.atlassian.net/jira/software/projects/CAT/boards/2
   - **Trello**: Collaborative tool for organizing tasks and planning workflows.
+              > https://trello.com/invite/b/zPP7GbGs/ATTI6ffc2391c0a1feb6d77cd77a66eefbe2EA8D11DE/clevercat-workspace
   - **Lucidchart or Draw.io**: For creating diagrams and visual representations of project workflows and system architectures.
 
 ### 2. Design and Prototyping
